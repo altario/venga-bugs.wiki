@@ -21,3 +21,7 @@ git push heroku master
 ```
 
 ---
+
+## Before Release
+
+- Stripe Production setup
