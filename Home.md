@@ -7,6 +7,7 @@
 #### TODO list:
 - Finish user slug
 - Test Referral API
+- Email System
 
 #### Before Production:
 
